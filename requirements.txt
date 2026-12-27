@@ -1,0 +1,11 @@
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+PyMuPDF==1.26.6
+starlette==1.6.0
+uvicorn==0.52.1
+python-multipart==0.0.32
+psutil==7.2.2
+httpx==0.28.1

@@ -1,0 +1,82 @@
+{
+  "petition.pdf": {
+    "expected": [
+      "12 February 2026",
+      "15 March 2026",
+      "29 March 2026",
+      "INR 400,000",
+      "INR 480,000",
+      "INR 80,000"
+    ],
+    "found": [
+      "12 February 2026",
+      "15 March 2026",
+      "29 March 2026",
+      "INR 400,000",
+      "INR 480,000",
+      "INR 80,000"
+    ]
+  },
+  "response_v1.pdf": {
+    "expected": [
+      "28 March 2026",
+      "29 March 2026",
+      "INR 480,000"
+    ],
+    "found": [
+      "28 March 2026",
+      "29 March 2026",
+      "INR 480,000"
+    ]
+  },
+  "response_v2.pdf": {
+    "expected": [
+      "28 March 2026",
+      "29 March 2026",
+      "30 March 2026",
+      "INR 480,000"
+    ],
+    "found": [
+      "28 March 2026",
+      "29 March 2026",
+      "30 March 2026",
+      "INR 480,000"
+    ]
+  },
+  "response.pdf": {
+    "expected": [
+      "7 April 2026",
+      "INR 160,000",
+      "INR 480,000"
+    ],
+    "found": [
+      "7 April 2026",
+      "INR 160,000",
+      "INR 480,000"
+    ]
+  },
+  "private_note.pdf": {
+    "expected": [
+      "7 April 2026",
+      "INR 160,000",
+      "INR 210,000",
+      "INR 320,000",
+      "INR 480,000"
+    ],
+    "found": [
+      "7 April 2026",
+      "INR 160,000",
+      "INR 210,000",
+      "INR 320,000",
+      "INR 480,000"
+    ]
+  },
+  "score": {
+    "tp": 21,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0
+  }
+}

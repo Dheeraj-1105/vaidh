@@ -1,0 +1,15 @@
+/workspace/scratch/2d163fc8d354/Vaidh_v2/verify.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient
+PASS  28 March 2026
+PASS version=v2 30 March 2026
+PASS tab=Files&doc=response_v1.pdf A newer copy exists
+PASS tab=Evaluation 9/9
+PASS tab=Research&case=9 no-dues
+PASS tab=Research&case=8&graph=1 operative text
+PASS tab=Research&q=payment&mode=Rank1 Extractive answer
+PASS tab=Files&fail=1 Cannot read
+PASS tab=Transcript&start=0&end=100 Nisha
+PASS tab=Source&part=1 Characters
+PASS client=b 160,000
+PASS client isolation
+PASS exact answer offsets and fixed rerank pools (10 queries)
